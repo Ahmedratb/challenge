@@ -1,0 +1,15 @@
+h1{
+  color: red;
+  padding:20px 50px;
+}
+p{
+  color:blue ;
+}
+button{
+  color: #250517 ;
+  background-color: #2B60DE ;
+}
+input {
+    display: block;
+    margin-bottom: 10px;
+}
